@@ -7,13 +7,17 @@ This README contains an overview of the Effective Collective project
 | --- | --- |
 | [Effective Collective Paper](Effective%20Collective%20Paper) | The paper, one file per section |
 | [antelope](antelope) | Smart contracts for Antelope chains such as Telos and XPR Network, one folder each |
+| [evm](evm) | Solidity contracts for Ethereum, its layer 2s, and the XRP and Bitcoin sidechains |
+| [solana](solana) | A Rust program for Solana |
+| [sui](sui) | Move contracts for Sui |
+| [stacks](stacks) | Clarity contracts for Stacks, a layer on Bitcoin |
 | [fiat](fiat) | Divides money in a bank account by the same weights, as a payment file for the bank |
-| [CHAINS.md](CHAINS.md) | Which other blockchains can run this, including XRP and Bitcoin |
+| [CHAINS.md](CHAINS.md) | How the blockchains compare, including XRP and Bitcoin |
 
 The 0.0.1 draft of the paper is in the folder **"Effective Collective Paper."** You can read an overview of it below. 
 
 ## A simple system, with Tetra for more
-Effective Collective is kept simple on purpose. Each collective is managed by **whoever sets up its contracts**. That operator verifies the first members, removes false accounts, and can upgrade the contracts. There is no council and there are no elections.
+Effective Collective is kept simple on purpose. Each collective is managed by **whoever sets up its contracts**. That operator verifies the first members, removes false accounts, and can upgrade the contracts on chains that allow it. There is no council and there are no elections.
 
 For more advanced needs, use [Tetra](https://know.tetra.earth). It has ways to create accountability that this simplified version doesn't:
 
