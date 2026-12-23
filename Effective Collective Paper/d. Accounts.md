@@ -9,17 +9,17 @@ Optionally, the collaborator may choose to become involved with sovereign leader
 ## Key Points of Wallets and Accounts 
 - Two Types of Accounts 
 	- **Active** Holds spendable ∑
-	- **Passive** Redirects received ∑ to a list of accounts
+	- **Passive** A list of recipients and weights. Recipients claim the ∑ their weight earns
 - Each **Collaborator** has 3 accounts
 	- **Primary** (Checking Account ) [Active]
-	- **Elective** (Sends ∑ to Elective Projects) [Passive]
-	- **Social** (Sends ∑ to Social Projects) [Passive]
+	- **Elective** (Lets Elective Projects claim ∑) [Passive]
+	- **Social** (Lets Social Projects claim ∑, through areas and leaders) [Passive]
 - Each **Project** has 3 accounts
-	- **Payroll** account (Sends ∑ to Employees)[Passive]
+	- **Payroll** account (Lets Employees claim ∑)[Passive]
 	- **Do** Account (To complete stated goals) [Active]
 	- **Be** Account (To grow / Improve project itself) [Active]
 - **Earth Collective ** has 3 accounts
-	- **Plenty** Account (Deposits 144 ∑ Daily in each of every individual's 3 accounts)
+	- **Plenty** Account (Creates ∑ when it is claimed: up to 144 ∑ daily for each of every individual's 3 accounts)
 	- **Integration** Account has a set limit of ∑ available for purchase
 	- **Future Account** Used to purchase and terraform land 
 
@@ -49,14 +49,23 @@ If one cannot borrow more effective, the transaction will be declined. Borrowing
 
 
 ## Passive Accounts
-Passive accounts redirect effective in the same moment it is received to either another passive account or an active account. 
+Passive accounts do not receive or send Effective. They hold a list of up to 144 recipients, each with a whole-number **weight**. The weights of a list add up to at most 144.
 
-Passive accounts can specify up to 144 addresses to send their currency. Passive accounts can only redirect Effective to specified types of accounts. {Is this true?}
+Each unit of weight earns its recipient 1 ∑ per day. The recipient claims all of it, from all of its supporters, in one transaction whenever it likes. 
 
-will be given 144 Effective (∑) per day in their Primary Account, which operates like a checking account. 
+- **Elective** lists can only name projects.
+- **Social** lists can only name areas and leaders, who each publish a list of projects of their own.
+
+### Why claim instead of send?
+Sending would take up to 144 transfers per person per day. With one million people, that is up to 144 million daily transfers. When recipients claim, a person's list costs one transaction when they change it, and a project's income costs one transaction when it collects, no matter how many people support it. 
+
+### Weight as its own currency
+A weight can also divide funds that already exist. Anyone can deposit a token in a **pot**, and each project can claim a share equal to its part of the total weight. The same lists can therefore direct new ∑, a donation, or a community's treasury. A community can also switch off the creation of ∑ and use the weights alone. 
 
 
 ## Hybrid Accounts
+> **Not in the first release.** For now, only the elective and social lists have weights.
+
 Any Active account **can operate** as a passive account at, the discretion of the account owner / director. Active accounts can operate as passive accounts anywhere from 1/144 to 144/144 with no restrictions to where the ∑ is sent. Any active or passive account can be the recipient, except the sending account itself. 
 
 Passive accounts **cannot** act as active accounts, as they are not equipped to hold ∑
@@ -66,6 +75,4 @@ Examples of Hybrid Use-cases
 - Projects fulfilling contractual obligations
 - Social projects aimed at distributing supplemental income
 
-y will not be charged a fee, they will be lent the effective and the transaction completed. 
 
-If the user cannot borrow more effective, the transaction will be declined. 

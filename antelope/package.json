@@ -1,0 +1,12 @@
+{
+  "name": "effective-collective-antelope",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "./build.sh && OUT=build-weights CDT_FLAGS=-DEC_MINTS=0 ./build.sh projects community",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "@vaulta/vert": "2.1.1"
+  }
+}

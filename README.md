@@ -3,21 +3,41 @@
 # About this Repo
 This README contains an overview of the Effective Collective project
 
-This repo will soon host the 0.0.1 release of the Effective Collective paper under the folder **"Effective Collective Paper."** For now, you can read an overview of the paper below. 
+| Folder | What it holds |
+| --- | --- |
+| [Effective Collective Paper](Effective%20Collective%20Paper) | The paper, one file per section |
+| [antelope](antelope) | Smart contracts for Antelope chains such as Telos and XPR Network, one folder each |
+| [CHAINS.md](CHAINS.md) | Which other blockchains can run this, including XRP and Bitcoin |
 
-## Directory (Published Drafts Only)
+The 0.0.1 draft of the paper is in the folder **"Effective Collective Paper."** You can read an overview of it below. 
 
-- [Abstract](https://github.com/dougbutner/effective-collective/blob/master/Effective%20Collective%20Paper/a.%20Abstract.md)
-- [Individuality (verification)](https://github.com/dougbutner/effective-collective/blob/master/Effective%20Collective%20Paper/m.%20Individuality%20(Verification).md)
+## Directory
+
+- [Abstract](Effective%20Collective%20Paper/a.%20Abstract.md)
+- [Introduction](Effective%20Collective%20Paper/b.%20Introduction.md)
+- [System Overview](Effective%20Collective%20Paper/c.%20System%20Overview.md)
+- [Accounts](Effective%20Collective%20Paper/d.%20Accounts.md)
+- [Currency](Effective%20Collective%20Paper/e.%20Currency.md)
+- [Projects](Effective%20Collective%20Paper/g.%20Projects.md)
+- [Communities and Sovereign Areas](Effective%20Collective%20Paper/h.%20Communities%20and%20Sovereign%20Areas.md)
+- [Leadership](Effective%20Collective%20Paper/i.%20Leadership.md)
+- [Time-based Economy](Effective%20Collective%20Paper/j.%20Time-based%20Economy.md)
+- [Garden Fund](Effective%20Collective%20Paper/k.%20Garden%20Fund.md)
+- [Council of Elders](Effective%20Collective%20Paper/l.%20Council%20of%20Elders.md)
+- [Individuality (Verification)](Effective%20Collective%20Paper/m.%20Individuality%20%28Verification%29.md)
+- [Transitioning from FIAT](Effective%20Collective%20Paper/n.%20Transitioning%20from%20FIAT.md)
+- [Ignorance and Information](Effective%20Collective%20Paper/o.%20Ignorance%20and%20Information.md)
 
 
 # Abstract
 
 Effective provides **daily income** to every collaborator in the system, and facilitates collaboration in the **funding of social and elective projects through collective choice**. 
 
-**Individuals become collaborators** by registering for a free digital wallet which automatically receives three equal deposits of Effective daily into three accounts.
+**Individuals become collaborators** by registering for a free digital wallet. Every day, each verified collaborator can claim and direct three equal amounts of Effective.
 
-The first deposit goes to a **Sovereign Account**, and is redirected towards leaders who support projects related to the geopolitical areas the person lives. The second goes to an **Elective Account**, and is redirected directly towards any project they desire to support. The third goes to a **Primary Account** and is spendable similar to crypto and FIAT currencies. 
+The first amount is **Sovereign**, and supports leaders who fund projects related to the geopolitical areas where the person lives. The second is **Elective**, and directly supports any project they choose. The third is **Primary**, and is spendable similar to crypto and FIAT currencies. 
+
+Collaborators set their support once as **weights**, and projects **claim** everything those weights have earned. 
 
 # Introduction
 >"A small group of  with the right ideas using the right means can change the world"
@@ -33,11 +53,11 @@ In elections, we have **one winner**, and several losers. In capitalistic econom
 **Balance can be created by introducing another, harmonious layer of energy exchange** where freely-distributed currency is summed together by intentional, collaborative citizens to be used for the harmonious mutual benefit of the **individual**, the **collective**, and **Gaia**. (harmony, resonance)
 
 ## Collaborative requirements
-Each person (**collaborator**) should receive the same amount of collaborative power once per day, represented by digital currency. 
+Each person (**collaborator**) should be able to claim the same amount of collaborative power once per day, represented by digital currency. 
 
 This digital currency should be a **cryptocurrency tradable for other cryptocurrencies and FIAT**. Each collaborator should also be given a daily amount of cryptocurrency to spend and trade with.
 
-The portion of this digital currency distribution pegged for collaboration should be **redirected to elective projects**, or to leaders lists of social projects related to a geographically-bound collective (Town, nation, etc). Which projects and leaders the currency goes to should be chosen before the currency is received, and published in a pseudo-anonymous list. This list of recipients should be able to be changed at any time, but only by the collaborator themselves. 
+The portion of this digital currency distribution pegged for collaboration should be **claimable by elective projects**, or by leaders' lists of social projects related to a geographically-bound collective (Town, nation, etc). Which projects and leaders can claim the currency should be chosen before it is earned, and published in a pseudo-anonymous list. This list of recipients should be able to be changed at any time, but only by the collaborator themselves. 
 
 This system will allow any number of people to pool their freely-given resources together to support projects that seek to create meaningful change in themselves, the collective and Gaia. 
 
@@ -63,11 +83,11 @@ In this paper, we describe a system that allows people to **focus collectively**
 Effective is a **collaborative economy** that works by giving people **daily currency** to (1) spend or save, (2) put towards social services and (3) support elective projects. The **sum** of every person's contribution is **given to projects** in a public registry **to complete the project's stated objectives**. 
 
 ## Key Points of Effective
-- **Free digital currency** (∑) distributed daily
+- **Free digital currency** (∑) claimable daily
 	- Daily, each person gets 432∑ split three ways: 
-		- For **themselves** (144∑ sent to Telos wallet)
-		- For **Social projects** where they live (144∑ to each community, city, county, state, nation, and planet leadership's social list)
-		- For **Elective projects** they choose (144∑ sent to pre-defined list of projects) 
+		- For **themselves** (144∑ claimed to their wallet)
+		- For **Social projects** where they live (144∑ shared between their community, city, county, state, nation, and world, highest at the community)
+		- For **Elective projects** they choose (144∑ claimable by the projects on their list) 
 - Goal is to harmonize **Individual**, **Collective** and **Gaia**
 - **Transparent Projects** & Democratic **Social Leadership** 
 - People must be **verified** and only hold one account
@@ -75,12 +95,12 @@ Effective is a **collaborative economy** that works by giving people **daily cur
 	- Biometric data unrecoverable from hash, but can be used to ensure only one account per person
 - Three "**wallets**" Per Person (Same as Mentioned Earlier)
 	- Debit-like **spending account**
-	- Editable passive list of **supported elective projects**
+	- Editable list of **supported elective projects**, each with a weight
 	- Editable supported **social leaders** list
 - **Social projects** provide free public services
 	- Citizens choose public leaders anonymously based on lists of social projects they support
 	- **Funding** directed by social leaders' **public lists**
-	- **Global**, **National**, **Region**, **District**, **City**, & **Community** levels
+	- **World**, **Nation**, **State**, **County**, **City**, & **Community** levels
 - **Elective projects** Funding for any type of project
 	- May be **public**, or **private**
 	- May be **locational** (e.g. housing), or **non-locational** (e.g. app)
