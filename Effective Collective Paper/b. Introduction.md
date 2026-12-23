@@ -19,7 +19,7 @@ Each individual (collaborator) should be able to claim the same amount of **coll
 
 This digital currency should be a cryptocurrency tradable for other cryptocurrencies and FIAT. Each collaborator should also be given a daily amount of cryptocurrency to spend, gift, and trade with.
 
-The portion of this digital currency distribution pegged for collaboration should be redirected to elective projects, or to leaders who support social projects related to a geographically-bound collective (Town, nation, etc). Which  s and leaders the currency goes to should be chosen before the currency is received, and published in a pseudo-anonymous list. This list of recipients should be able to be changed at any time, but only by the collaborator themselves. 
+The portion of this digital currency distribution pegged for collaboration should be claimable by elective projects, or to leaders who support social projects related to a geographically-bound collective (Town, nation, etc). Which projects and leaders can claim the currency should be chosen before it is earned, and published in a pseudo-anonymous list. This list of recipients should be able to be changed at any time, but only by the collaborator themselves. 
 
 This system will allow any number of individual collaborators to pool their freely-given resources together to support projects that seek to create meaningful change in themselves, the collective and Gaia. 
 

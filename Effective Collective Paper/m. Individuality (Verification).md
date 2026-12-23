@@ -3,6 +3,8 @@
 
 ## Key Points
 - We will implement Social Verification for the time being, but acknowledge biometric data may be useful as well. 
+	- Three verified people must vouch for each new person
+	- A person can vouch once per day, and loses the right to vouch if three people they vouched for are removed
 - **One individual** (person) per account, enforced through verification
 - Every individual resident of Earth can have an account, **no restriction** to gender, nationality, terms with any government or list of individuals
 - **Age 12** is the minimum age to open an account 
@@ -20,9 +22,9 @@ First and foremost, a person's name, government ID, or any other ID should **nev
 
 Each individual must have **equal collaborative power** and opportunities. There are **no special privileges**, economically or socially, for system founders, wealth holders, etc, outside of the Council of Elders, Project leaders, and Social Leaders.
 
-The only required user-supplied data points are **date of birth,** and **home city** / town. Home city is used to determine which social leaders they are able to support, and where that support goes. This can be changed over time.  
+The only required user-supplied data points are a **statement that they are 12 or older** and, if they want to support local projects, the **areas where they live**. A date of birth is never stored. Home areas are used to determine which social leaders they are able to support, and where that support goes. This can be changed over time.  
 
-Birth date is needed because each person must be over the age of 12 to get an account. This age is chosen because it is when the brain starts making beta waves, implying the individual can start making critical decisions for their community.
+The statement is needed because each person must be 12 or older to get an account. The people who vouch for them confirm it. This age is chosen because it is when the brain starts making beta waves, implying the individual can start making critical decisions for their community.
 
 ## System Integrity
 All of these must be maintained for the integrity of the system
