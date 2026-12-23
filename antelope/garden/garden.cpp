@@ -14,7 +14,7 @@ ACTION garden::setstewards(const vector<name>& stewards, const uint8_t& threshol
       check(is_account(stewards[i]), "Steward account does not exist");
       check(i == 0 || stewards[i - 1] < stewards[i], "🌳 Stewards must be in ascending order, without repeats");
    }
-   council_t(get_self(), get_self().value).set(council{ .stewards = stewards, .threshold = threshold }, get_self());
+   settings_t(get_self(), get_self().value).set(settings{ .stewards = stewards, .threshold = threshold }, get_self());
 }//END setstewards()
 
 // === Propose === //
@@ -42,7 +42,7 @@ ACTION garden::propose(const name& steward, const name& to, const name& token_co
 // --- Adds an approval, and pays the grant when it has enough --- //
 ACTION garden::approve(const name& steward, const uint64_t& id) {
    require_auth(steward);
-   const council c = require_steward(steward);
+   const settings c = require_steward(steward);
 
    grants_t grants(get_self(), get_self().value);
    auto itr = grants.require_find(id, "🔎 No such grant");
@@ -93,8 +93,8 @@ ACTION garden::setplot(const uint64_t& id, const string& title, const string& ur
 
 // === Helpers === //
 
-garden::council garden::require_steward(const name& steward) {
-   const council c = council_t(get_self(), get_self().value).get_or_default();
+garden::settings garden::require_steward(const name& steward) {
+   const settings c = settings_t(get_self(), get_self().value).get_or_default();
    check(has(c.stewards, steward), "🌳 Only stewards can do this");
    return c;
 }//END require_steward()

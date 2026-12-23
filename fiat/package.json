@@ -1,0 +1,6 @@
+{
+  "name": "effective-collective-fiat",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}

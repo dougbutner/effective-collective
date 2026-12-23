@@ -1,0 +1,7 @@
+# Public test phrase, for the simulated network only. Never send funds to it
+[network]
+name = "devnet"
+
+[accounts.deployer]
+mnemonic = "test test test test test test test test test test test junk"
+balance = 100_000_000_000_000

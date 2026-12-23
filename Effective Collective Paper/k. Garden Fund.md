@@ -26,7 +26,7 @@ This keeps the total at 432∑ per person per day, so inflation stays predictabl
 
 At least two approvals are always needed, so no one person can move the funds. If a steward leaves, their earlier approvals stop counting. 
 
-Who the stewards are is connected to the Council of Elders, and is still open. 
+The stewards are named by the operator of the collective (see Administration). 
 
 ## Land Registry
 Each plot has a title, a size, and a link to its boundaries, deed, and reports. The legal deed is held under the laws of the place where the land is. The on-chain record is a public statement of what the fund cares for, and does not replace the deed. 

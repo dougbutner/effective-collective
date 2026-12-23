@@ -1,0 +1,19 @@
+{
+  "name": "effective-collective-solana",
+  "private": true,
+  "type": "module",
+  "main": "client/index.js",
+  "scripts": {
+    "build": "cargo build-sbf --tools-version v1.59 --arch v3",
+    "test": "node --test",
+    "costs": "node tests/costs.js"
+  },
+  "dependencies": {
+    "@solana/kit": "^8.6.0"
+  },
+  "devDependencies": {
+    "@solana-program/system": "^0.14.0",
+    "@solana-program/token": "^0.16.0",
+    "litesvm": "1.6.5"
+  }
+}

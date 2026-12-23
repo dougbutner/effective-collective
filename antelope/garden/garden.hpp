@@ -34,7 +34,7 @@ class [[eosio::contract("garden")]] garden : public contract {
       using cancel_action      = eosio::action_wrapper<"cancel"_n, &garden::cancel>;
       using setplot_action     = eosio::action_wrapper<"setplot"_n, &garden::setplot>;
 
-      TABLE council {
+      TABLE settings {
          vector<name> stewards;
          uint8_t      threshold = 0;
       };
@@ -57,10 +57,10 @@ class [[eosio::contract("garden")]] garden : public contract {
          uint64_t primary_key()const { return id; }
       };
 
-      using council_t = eosio::singleton<"council"_n, council>;
+      using settings_t = eosio::singleton<"settings"_n, settings>;
       using grants_t  = eosio::multi_index<"grants"_n, grant>;
       using plots_t   = eosio::multi_index<"plots"_n, plot>;
 
    private:
-      council require_steward(const name& steward);
+      settings require_steward(const name& steward);
 };

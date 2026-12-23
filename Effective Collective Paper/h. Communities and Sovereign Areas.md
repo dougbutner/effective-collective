@@ -39,7 +39,7 @@ This also rewards organizing. When people open their community, support that was
 ## Opening an Area
 Four verified people open an area together. They name it, choose the larger area that contains it, and choose the account that will represent it. This follows Tetra, where four founding members activate a region. 
 
-An area's account should be a multisig held by its elected chiefs, described in Leadership.
+An area's account should be a multisig shared by several people, described in Leadership.
 
 **[Draft]** Two groups may open the same place twice. The system does not decide which is the real one. People do, by choosing where their weight goes. 
 

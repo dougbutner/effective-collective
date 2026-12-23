@@ -1,0 +1,34 @@
+[project]
+name = "effective-collective"
+description = "Claimable flow funding on Stacks"
+telemetry = false
+
+[contracts.sip-010-trait]
+path = "contracts/sip-010-trait.clar"
+clarity_version = 7
+epoch = "4.1"
+
+[contracts.pot-token]
+path = "tests/pot-token.clar"
+clarity_version = 7
+epoch = "4.1"
+
+[contracts.verify]
+path = "contracts/verify.clar"
+clarity_version = 7
+epoch = "4.1"
+
+[contracts.sum]
+path = "contracts/sum.clar"
+clarity_version = 7
+epoch = "4.1"
+
+[contracts.collective]
+path = "contracts/collective.clar"
+clarity_version = 7
+epoch = "4.1"
+
+[contracts.garden]
+path = "contracts/garden.clar"
+clarity_version = 7
+epoch = "4.1"
