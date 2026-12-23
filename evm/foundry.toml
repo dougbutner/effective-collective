@@ -1,0 +1,17 @@
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+libs = ["lib"]
+solc_version = "0.8.33"
+evm_version = "paris"   # No newer opcodes, so it also runs on chains that upgrade slowly
+optimizer = true
+optimizer_runs = 1000000
+remappings = ["forge-std/=lib/forge-std/src/", "solady/=lib/solady/src/"]
+
+[fuzz]
+runs = 256
+
+[lint]
+# Every narrowing cast is bounded by the checks around it: weights by 144, ids by uint32, pot amounts by uint96
+exclude_lints = ["unsafe-typecast", "mixed-case-function", "asm-keccak256"]
