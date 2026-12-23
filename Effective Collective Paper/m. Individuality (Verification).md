@@ -20,7 +20,7 @@
 ## Verified Individuality Overview
 First and foremost, a person's name, government ID, or any other ID should **never be stored** or even asked by the verification system. This ensures each individuals equality in the eyes of Effective. 
 
-Each individual must have **equal collaborative power** and opportunities. There are **no special privileges**, economically or socially, for system founders, wealth holders, etc, outside of the Council of Elders, Project leaders, and Social Leaders.
+Each individual must have **equal collaborative power** and opportunities. There are **no special privileges**, economically or socially, for system founders, wealth holders, etc, outside of the operator, Project leaders, and Social Leaders.
 
 The only required user-supplied data points are a **statement that they are 12 or older** and, if they want to support local projects, the **areas where they live**. A date of birth is never stored. Home areas are used to determine which social leaders they are able to support, and where that support goes. This can be changed over time.  
 

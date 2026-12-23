@@ -52,4 +52,6 @@ The tests run the compiled contracts in an emulator ([VeRT](https://www.npmjs.co
 2. Deploy each contract, and add `eosio.code` to the active permission of `projects`, `community` and `garden`.
 3. Call `create` on sumtoken, `seed` on verify with the founding members, and `addworld` on community.
 
+The account that deploys a contract manages it, for example to remove false members with `revoke`. Use a multisig if several people share this. For elections and more accountability, see [Tetra](https://know.tetra.earth).
+
 These contracts have not been audited or run on a live network. Use a testnet first.

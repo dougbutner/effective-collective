@@ -21,6 +21,9 @@ The design needs four things from a blockchain: contracts that store data, a cus
 - **Stacks: yes.** It uses its own language, Clarity, so it needs its own version. Its transactions [settle on Bitcoin](https://www.spark.money/tools/bitcoin-sidechain-comparison).
 - Both rely on a group of signers to move bitcoin in and out. That is a trust that Bitcoin itself doesn't ask for.
 
+## Banks and SWIFT
+Money in a bank account can follow the same weights through a payment file. See [fiat](fiat).
+
 ## Repositories
 One per technology, not one per chain, because the same contract runs on every chain of its kind:
 

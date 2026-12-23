@@ -51,5 +51,5 @@ As described in Accounts, a project's funds serve three purposes: **Payroll**, *
 ## Closing a Project
 A project can be closed by its owner. It stops earning that day, and can still claim what it had already earned. Closing is permanent. 
 
-## Open Question
-A person can support a project they own. This turns their elective support into personal spending. The system can't fully prevent it, because two people could support each other's projects instead, but the public registry makes it visible. Whether to add a rule, such as a minimum number of supporters, is undecided. 
+## Supporting Your Own Project
+A person can support a project they own with their elective weight. A baker can fund their own bakery, and an artist their own work. The public registry shows who owns each project and who supports it, so others can see this and decide for themselves. 

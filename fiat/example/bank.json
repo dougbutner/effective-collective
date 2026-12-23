@@ -1,0 +1,7 @@
+{
+  "payer": { "name": "Example Collective", "town": "Amsterdam", "country": "NL", "iban": "NL91ABNA0417164300", "bic": "TESTNL2A" },
+  "payees": {
+    "1": { "name": "Example Garden", "town": "Berlin", "country": "DE", "iban": "DE89370400440532013000", "bic": "TESTDEFF" },
+    "2": { "name": "Example Clinic", "town": "Austin", "country": "US", "account": "000123456789", "bic": "TESTUS33" }
+  }
+}

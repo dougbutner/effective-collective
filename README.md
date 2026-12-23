@@ -7,9 +7,25 @@ This README contains an overview of the Effective Collective project
 | --- | --- |
 | [Effective Collective Paper](Effective%20Collective%20Paper) | The paper, one file per section |
 | [antelope](antelope) | Smart contracts for Antelope chains such as Telos and XPR Network, one folder each |
+| [fiat](fiat) | Divides money in a bank account by the same weights, as a payment file for the bank |
 | [CHAINS.md](CHAINS.md) | Which other blockchains can run this, including XRP and Bitcoin |
 
 The 0.0.1 draft of the paper is in the folder **"Effective Collective Paper."** You can read an overview of it below. 
+
+## A simple system, with Tetra for more
+Effective Collective is kept simple on purpose. Each collective is managed by **whoever sets up its contracts**. That operator verifies the first members, removes false accounts, and can upgrade the contracts. There is no council and there are no elections.
+
+For more advanced needs, use [Tetra](https://know.tetra.earth). It has ways to create accountability that this simplified version doesn't:
+
+| | Effective Collective | Tetra |
+| --- | --- | --- |
+| Who manages it | Whoever sets up the contracts | Leaders elected in face-to-face meetings, for limited terms |
+| Changing rules | The operator | Proposed by Representatives, approved by Chiefs |
+| Judging projects | People read reports and move their support | Deliverables are rated |
+| Reputation | None | Levels, connections, and accolades on a Passport |
+| Supporting your own project | Allowed, and publicly visible | Not covered by its documentation |
+
+The two currencies are separate. ∑ is equal for everyone, and Tetra's RA is not related to it.
 
 ## Directory
 
@@ -23,7 +39,7 @@ The 0.0.1 draft of the paper is in the folder **"Effective Collective Paper."** 
 - [Leadership](Effective%20Collective%20Paper/i.%20Leadership.md)
 - [Time-based Economy](Effective%20Collective%20Paper/j.%20Time-based%20Economy.md)
 - [Garden Fund](Effective%20Collective%20Paper/k.%20Garden%20Fund.md)
-- [Council of Elders](Effective%20Collective%20Paper/l.%20Council%20of%20Elders.md)
+- [Administration](Effective%20Collective%20Paper/l.%20Administration.md)
 - [Individuality (Verification)](Effective%20Collective%20Paper/m.%20Individuality%20%28Verification%29.md)
 - [Transitioning from FIAT](Effective%20Collective%20Paper/n.%20Transitioning%20from%20FIAT.md)
 - [Ignorance and Information](Effective%20Collective%20Paper/o.%20Ignorance%20and%20Information.md)
