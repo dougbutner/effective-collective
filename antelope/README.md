@@ -54,4 +54,14 @@ The tests run the compiled contracts in an emulator ([VeRT](https://www.npmjs.co
 
 The account that deploys a contract manages it, for example to remove false members with `revoke`. Use a multisig if several people share this. For elections and more accountability, see [Tetra](https://know.tetra.earth).
 
-These contracts have not been audited or run on a live network. Use a testnet first.
+These contracts run on the [Telos testnet](../TESTNETS.md#antelope). They have not been audited or run with real money. Use a testnet first.
+
+## Try it on a testnet
+Make an account on the [Telos testnet](https://app.telos.net/testnet/developers), and save its private key as `{"key": "..."}` in `~/testnet/telos.json`. Put that account first in [testnet/accounts.js](testnet/accounts.js) and choose unused names for the others. It pays for everything. Build the contracts, then run:
+
+```sh
+node testnet/deploy.js        # Creates test accounts and deploys
+node testnet/run.js           # Members join, claim and support
+node testnet/run.js funds     # Divides a pot and pays a grant
+node testnet/run.js collect   # A day or more later: collects the ∑ earned
+```

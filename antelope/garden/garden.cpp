@@ -27,9 +27,14 @@ ACTION garden::propose(const name& steward, const name& to, const name& token_co
    check(quantity.is_valid() && quantity.amount > 0, "must use a positive quantity");
    check(purpose.size() > 0 && purpose.size() <= 256, "📝 Purpose must be 1 to 256 bytes");
 
+   counter_t counters(get_self(), get_self().value);
+   counter c = counters.get_or_default();
+   c.last++;
+   counters.set(c, get_self());
+
    grants_t grants(get_self(), get_self().value);
    grants.emplace(steward, [&](auto& row) {
-      row.id             = grants.available_primary_key();
+      row.id             = c.last;
       row.to             = to;
       row.token_contract = token_contract;
       row.quantity       = quantity;

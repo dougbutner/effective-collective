@@ -266,16 +266,16 @@ test('garden grants need enough current stewards', async () => {
   const propose = (who, amount) => g.propose([who, 'owner1', TOKEN, `${amount} SUM`, 'Trees']).send(who)
   await fails(propose('dee', 1), /Only stewards/)
   await propose('ana', 60)
-  await fails(g.approve(['ana', 0]).send('ana'), /already approved/)
+  await fails(g.approve(['ana', 1]).send('ana'), /already approved/)
   await g.setstewards([['ben', 'cam', 'dee'], 2]).send()
-  await g.approve(['ben', 0]).send('ben') // Ana left, so this is only the first
+  await g.approve(['ben', 1]).send('ben') // Ana left, so this is only the first
   assert.equal(t.balance('owner1'), 0)
-  await g.approve(['cam', 0]).send('cam')
+  await g.approve(['cam', 1]).send('cam')
   assert.equal(t.balance('owner1'), 60)
-  await fails(g.approve(['dee', 0]).send('dee'), /No such grant/)
   await propose('ben', 1)
-  await fails(g.cancel(['cam', 0]).send('cam'), /Only the proposer/)
-  await g.cancel(['ben', 0]).send('ben')
+  await fails(g.approve(['dee', 1]).send('dee'), /No such grant/) // Ids are never used again
+  await fails(g.cancel(['cam', 2]).send('cam'), /Only the proposer/)
+  await g.cancel(['ben', 2]).send('ben')
   await g.setplot([1, 'First garden', 'ipfs://y', 5000]).send()
   assert.equal(t.garden.tables.plots().getTableRows().length, 1)
 })

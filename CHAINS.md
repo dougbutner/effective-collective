@@ -27,7 +27,7 @@ Money in a bank account can follow the same weights through a payment file. See 
 ## Folders
 Everything is in this repository, with one folder and one README per technology. There isn't one per chain, because the same contracts run on every chain of a kind.
 
-None of the contracts have been audited or run on a public network yet.
+The contracts have been tried on public test networks, see [TESTNETS.md](TESTNETS.md). None have been audited or run with real money yet.
 
 ## Which one to choose
 

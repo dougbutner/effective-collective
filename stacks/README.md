@@ -67,4 +67,6 @@ The tests include random activity compared with a plain ledger that pays every p
 
 Whoever deploys is the operator, and keeps the world's project list until `set-owner` hands it over.
 
-These contracts have not been audited or run on a live network. Use testnet first.
+Deploy without a fixed Clarity version. Since Stacks 4.1, the network refuses contracts that ask for one.
+
+These contracts run on the [Stacks testnet](../TESTNETS.md#stacks). They have not been audited or run with real money. Use testnet first.

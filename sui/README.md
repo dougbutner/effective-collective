@@ -67,4 +67,4 @@ Then call, with the ids that publishing prints:
 2. `verify::seed` with the first members. At least four are needed to open an area
 3. `setup::start<P>` with the pot coin's type, whether support creates new ∑, the owner of the world area, and the garden's stewards
 
-These contracts have not been audited or run on a public network. Use testnet first.
+These contracts run on the [Sui testnet](../TESTNETS.md#sui). They have not been audited or run with real money. Use testnet first.
