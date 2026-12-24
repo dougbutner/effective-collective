@@ -30,7 +30,7 @@ Measured by `npm run costs`. A transaction can use up to 1,400,000 compute units
 
 Collecting costs the same for any number of supporters.
 
-The larger cost is the deposit Solana asks for storage, paid once: about 0.003 SOL for a member, 0.0015 SOL for a project, and 0.003 SOL for an area. Someone else can pay the deposit and the fees for a member. Titles and links are only kept in the transaction history, so they need no deposit.
+The larger cost is the deposit Solana asks for storage, paid once: about 0.0011 SOL for a member, 0.0006 SOL for a project, and 0.0011 SOL for an area (December 2026). Someone else can pay the deposit and the fees for a member. Titles and links are only kept in the transaction history, so they need no deposit.
 
 ## Differences from the Antelope version
 - **Collecting:** anyone can trigger it, and the project's owner is always the one paid
@@ -78,4 +78,13 @@ The tests include random activity compared with a plain ledger that pays every p
 
 The operator keeps the world's project list until `client.setOwner` hands it over.
 
-The program has been deployed and started on a local Solana network. It has not been audited or run on a public one. Use devnet first.
+## Try it on devnet
+After step 1, this starts the program with a test pot, and uses every main feature with five test members. `OPERATOR` is a key file with about 0.1 test SOL. It pays for everything:
+
+```sh
+export OPERATOR=~/.config/solana/id.json
+node testnet/run.js
+node testnet/run.js collect   # A day or more later: collects the ∑ earned
+```
+
+The program runs on [Solana devnet](../TESTNETS.md#solana). It has not been audited or run with real money. Use devnet first.

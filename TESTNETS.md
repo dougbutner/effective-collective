@@ -7,7 +7,7 @@ The contracts run on public test networks, where coins have no value. On every n
 | **Sui** | Sui testnet | Works |
 | **Stacks** | Stacks testnet | Works |
 | **EVM** | XRPL EVM testnet | Script ready, waiting for test coins |
-| **Solana** | Solana devnet | Waiting for test coins. Deploying needs about 0.46 SOL |
+| **Solana** | Solana devnet | Works |
 
 ## What was tested
 - **Membership:** the first four members are added, and the fifth joins with three vouches
@@ -50,6 +50,17 @@ Package [`0x7e7bf63c46236f2c20be2a8e696764d69ba06b208efa60d3b9ab2868f13265ac`](h
 | Claim | 0.0023 SUI |
 | Support two projects | 0.0031 SUI |
 | Collect | 0.0020 SUI |
+
+### Solana
+Program [`Hezf46svb3kFdqDoHkDop7X2wEonW4WmeLFa4zvmUa1T`](https://explorer.solana.com/address/Hezf46svb3kFdqDoHkDop7X2wEonW4WmeLFa4zvmUa1T?cluster=devnet)
+
+| Action | Compute units |
+| --- | --- |
+| Claim | 1,718 |
+| Support two projects | 1,304 |
+| Collect, with a pot | 2,039 |
+
+Deploying cost 0.17 SOL, almost all of it a deposit for storage. To repeat the test, see [solana/testnet](solana/testnet).
 
 ### Stacks
 Deployed by [`ST3SWWKRMKBG5Q2HJK3GZ0C2WEP77PDYJHJG6VW3F`](https://explorer.hiro.so/address/ST3SWWKRMKBG5Q2HJK3GZ0C2WEP77PDYJHJG6VW3F?chain=testnet), under the names `sip-010-trait`, `pot-token`, `verify`, `sum`, `collective` and `garden`.

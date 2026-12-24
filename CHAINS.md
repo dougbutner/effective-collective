@@ -34,7 +34,7 @@ The contracts have been tried on public test networks, see [TESTNETS.md](TESTNET
 | Chain | One daily claim | Best for |
 | --- | --- | --- |
 | **Antelope** | Usually no fee | Daily claims by many people |
-| **Solana** | 1,713 compute units | Low fees, after a storage deposit of about 0.003 SOL per member |
+| **Solana** | 1,713 compute units | Low fees, after a storage deposit of about 0.0011 SOL per member |
 | **Sui** | About 0.0023 SUI | Low fees, and apps that pay fees for their users |
 | **Stacks** | 0.08% of a block | Holding the pot in bitcoin, as sBTC |
 | **EVM** | 44,472 gas | Layer 2s. Too expensive on Ethereum mainnet for most people |
