@@ -6,7 +6,7 @@ The contracts run on public test networks, where coins have no value. On every n
 | **Antelope** | Telos testnet | Works |
 | **Sui** | Sui testnet | Works |
 | **Stacks** | Stacks testnet | Works |
-| **EVM** | XRPL EVM testnet | Script ready, waiting for test coins |
+| **EVM** | XRPL EVM testnet | Passes on a local network. Paused, because the bridge for test coins is stuck |
 | **Solana** | Solana devnet | Works |
 
 ## What was tested
