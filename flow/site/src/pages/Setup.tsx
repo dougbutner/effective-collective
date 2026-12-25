@@ -128,7 +128,9 @@ export function Setup() {
               : antelopeFees(chain, account, checked.recipients, choice.all ? [] : coins))} />
             : <p class="hint">Fees appear here when the list is complete. You don’t need to log in to see them.</p>}
           <p class="hint">Check <a href="#/law">where this is allowed</a> for you and the people you pay.</p>
-          <button type="button" class="big" disabled={!!blocker || !!task.busy} onClick={create}>{state?.kind === 'splitter' ? 'Save this split' : 'Create splitter'}</button>
+          {made && chain.kind === 'evm'
+            ? <><p class="hint">Your splitter is ready, below.</p><button type="button" class="quiet" onClick={() => setMade(undefined)}>Make another one</button></>
+            : <button type="button" class="big" disabled={!!blocker || !!task.busy} onClick={create}>{state?.kind === 'splitter' ? 'Save this split' : 'Create splitter'}</button>}
           {blocker && <p class="hint">{blocker}</p>}
           {task.busy && <p class="busy" role="status">{task.busy}</p>}
           {task.error && <Notice kind="error">{task.error}</Notice>}

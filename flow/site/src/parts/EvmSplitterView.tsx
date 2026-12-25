@@ -7,7 +7,7 @@ import { formatAmount, parseAmount, short } from '../lib/format.ts'
 import { useLogin } from '../lib/session.tsx'
 import { formatPercent } from '../lib/shares.ts'
 import type { Coin, EvmChain, SplitRecord } from '../lib/types.ts'
-import { Address, Notice, TxLink, useTask } from './bits.tsx'
+import { Address, Notice, ShareLink, TxLink, useTask } from './bits.tsx'
 import { Fees } from './Fees.tsx'
 import { History } from './History.tsx'
 import { Recipients } from './Recipients.tsx'
@@ -53,7 +53,7 @@ export function EvmSplitterView({ chain, address, extraCoins = [] }: { chain: Ev
   return (
     <div class="splitter">
       <div class="splitter-head">
-        <h3><Address chain={chain} value={address} /></h3>
+        <h3><Address chain={chain} value={address} /> <ShareLink chain={chain} address={address} /></h3>
         <p class="hint">
           {splitter.owner === NATIVE ? 'Locked. Nobody can change this list.' : isOwner ? 'You own this splitter and can change its list.' : <>Owned by {short(splitter.owner)}.</>}
           {' '}{splitter.allCoins ? 'Splits all coins.' : `Splits ${holdings.filter((h) => h.on).map((h) => h.coin.symbol).join(', ') || 'only chosen coins'}.`}

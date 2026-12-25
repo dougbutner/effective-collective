@@ -1,6 +1,6 @@
 import type { ComponentChildren } from 'preact'
 import { useEffect, useRef, useState } from 'preact/hooks'
-import { addressLink, chains, txLink } from '../lib/chains.ts'
+import { addressLink, splitterLink, chains, txLink } from '../lib/chains.ts'
 import { explain, short } from '../lib/format.ts'
 import { useLogin } from '../lib/session.tsx'
 import type { Chain } from '../lib/types.ts'
@@ -35,6 +35,17 @@ export function Address({ chain, value, label }: { chain: Chain; value: string; 
         {copied ? 'Copied' : 'Copy'}
       </button>
     </span>
+  )
+}
+
+/** Copies a link to this splitter's own page */
+export function ShareLink({ chain, address }: { chain: Chain; address: string }) {
+  const [copied, setCopied] = useState(false)
+  const link = `${location.origin}${location.pathname}${splitterLink(chain, address)}`
+  return (
+    <button type="button" class="link" onClick={() => navigator.clipboard.writeText(link).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1500) })}>
+      {copied ? 'Link copied' : 'Copy a link for recipients'}
+    </button>
   )
 }
 

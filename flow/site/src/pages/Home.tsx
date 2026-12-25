@@ -62,6 +62,15 @@ export function Home() {
       </section>
 
       <section class="limits">
+        <h2>See one at work</h2>
+        <p>These splitters run on public test networks. Look at who they pay and their recent splits, without logging in.</p>
+        <ul>
+          <li><a href="#/splits/telos-evm-testnet/0x925796383adE5FaA85004f313180E62fE636DE0e">On the Telos EVM testnet</a></li>
+          <li><a href="#/splits/telos-testnet/flowsplit2dc">On the Telos testnet</a></li>
+        </ul>
+      </section>
+
+      <section class="limits">
         <h2>Before you use real money</h2>
         <ul>
           <li>The contracts are tested but not audited. Start on a test network, then with small amounts.</li>

@@ -6,7 +6,7 @@ import { formatAmount, parseAmount } from '../lib/format.ts'
 import { useLogin } from '../lib/session.tsx'
 import { formatPercent } from '../lib/shares.ts'
 import type { AntelopeChain, Coin, SplitRecord } from '../lib/types.ts'
-import { Address, Notice, TxLink, useTask } from './bits.tsx'
+import { Address, Notice, ShareLink, TxLink, useTask } from './bits.tsx'
 import { Coins } from './Coins.tsx'
 import { History } from './History.tsx'
 import { Recipients } from './Recipients.tsx'
@@ -59,7 +59,7 @@ export function AntelopeSplitterView({ chain, account }: { chain: AntelopeChain;
   return (
     <div class="splitter">
       <div class="splitter-head">
-        <h3><Address chain={chain} value={account} /></h3>
+        <h3><Address chain={chain} value={account} /> <ShareLink chain={chain} address={account} /></h3>
         <p class="hint">{splitter.all ? 'Splits all coins.' : splitter.coins.length ? `Splits ${splitter.coins.map((c) => c.code).join(', ')}.` : 'Paused, no coins are turned on.'}</p>
       </div>
       <Stream compact from={account} branches={splitter.recipients.map((r) => ({ name: names[r.to] ?? r.to, share: r.share }))} />

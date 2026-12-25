@@ -6,7 +6,7 @@ You need a browser wallet and a little of the network's coin for fees. On a test
 
 ## 1. Choose a network
 
-On the [setup page](https://dougbutner.github.io/effective-collective/#/setup), pick a network where the people who pay you already have accounts. [Networks compared](networks.md) helps you choose. **Base Sepolia** and **Telos testnet** are good places to practise.
+On the [setup page](https://dougbutner.github.io/effective-collective/#/setup), pick a network where the people who pay you already have accounts. [Networks compared](networks.md) helps you choose. To practise, use the **Telos testnet** or **Telos EVM testnet**. Their free coins need no sign-up. **Base Sepolia** works too, but its faucets ask you to sign in.
 
 ## 2. Log in
 
@@ -44,5 +44,7 @@ The preview shows what it costs to create the splitter, and what each payment wi
 ## 7. Test it
 
 Send a small payment with the test form. The recent splits below it show who received what. When the amounts are right, share the address.
+
+**Copy a link for recipients**, next to the address, gives you a page for your recipients. It shows who is paid and the recent splits, and they don't need to log in.
 
 **Tell people which network to use.** An EVM splitter exists on one network only. The same address on another network is not yours to use, and coins sent there may be lost.

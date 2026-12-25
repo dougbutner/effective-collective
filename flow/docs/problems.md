@@ -18,7 +18,7 @@ Their address refused the payment, for example because the token's issuer blocke
 
 ## My splitter isn't in the list
 
-The site looks through your account's latest 1,500 transactions, or 60 on a few networks. Paste the splitter's address under **Or open any splitter**. Also check that the right network is selected. If you made it with a multisig, it always has to be opened by its address.
+The site looks through your account's latest 1,500 transactions, or 60 on a few networks. Paste the splitter's address under **Or open any splitter**. Also check that the right network is selected. The link from **Copy a link for recipients** always opens it. If you made it with a multisig, it always has to be opened by its address.
 
 ## The history is empty
 

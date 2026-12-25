@@ -87,6 +87,7 @@ try {
   await create.click()
   await page.getByRole('heading', { name: 'Your splitter is ready' }).waitFor()
   const splitter = await page.locator('.made .address a').first().getAttribute('title')
+  assert.equal(await create.count(), 0) // So nobody pays for a second one by accident
   step(`created ${splitter}`)
 
   await page.getByLabel('Amount').fill('3')
@@ -136,6 +137,15 @@ try {
   assert.match(second, /10 *\n?|TUSD/)
   await shot('splits')
   step('the list can be changed, and old splits keep their old shares')
+
+  const visitor = await browser.newPage()
+  visitor.on('pageerror', (e) => problems.push(e.message))
+  await visitor.goto(`${site}#/splits/local/${splitter}`)
+  await visitor.waitForFunction(() => document.querySelectorAll('.history > li').length === 4)
+  assert.equal(await visitor.locator('.splitter-head a').first().getAttribute('title'), splitter)
+  await visitor.goto(`${site}#/splits/local/0x123`)
+  await visitor.getByText('This link has no valid address').waitFor()
+  step('a shared link opens the splitter without logging in, and a broken one says so')
 
   assert.deepEqual(problems, [])
 } finally {
