@@ -1,0 +1,11 @@
+{
+  "coin payment, 2 recipients": "25151",
+  "coin payment, 20 recipients": "165738",
+  "coin payment, 5 recipients": "48580",
+  "deploy, 2 recipients": "1344570",
+  "deploy, 20 recipients": "2083635",
+  "deploy, 5 recipients": "1645013",
+  "token split, 2 recipients": "37754",
+  "token split, 20 recipients": "239265",
+  "token split, 5 recipients": "71332"
+}

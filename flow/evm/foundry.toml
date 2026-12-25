@@ -1,0 +1,16 @@
+[profile.default]
+src = "src"
+test = "test"
+libs = ["../evm/lib"]
+allow_paths = ["../../evm/lib"]
+solc_version = "0.8.33"
+evm_version = "paris"   # No newer opcodes, so it also runs on chains that upgrade slowly
+optimizer = true
+optimizer_runs = 200  # Weighs a cheap deployment against cheap payments. Payments barely change with more
+via_ir = true
+bytecode_hash = "none"  # The same source always gives the same bytecode
+cbor_metadata = false
+remappings = ["forge-std/=../../evm/lib/forge-std/src/", "solady/=../../evm/lib/solady/src/"]
+
+[fuzz]
+runs = 256

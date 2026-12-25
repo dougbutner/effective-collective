@@ -1,0 +1,12 @@
+{
+  "name": "flow-splitter-antelope",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "./build.sh",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "@vaulta/vert": "2.1.1"
+  }
+}
