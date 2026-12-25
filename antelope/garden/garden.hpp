@@ -57,7 +57,11 @@ class [[eosio::contract("garden")]] garden : public contract {
          uint64_t primary_key()const { return id; }
       };
 
+      // The last grant's id. Ids are never used again, so an approval can't land on a newer grant
+      TABLE counter { uint64_t last = 0; };
+
       using settings_t = eosio::singleton<"settings"_n, settings>;
+      using counter_t = eosio::singleton<"counter"_n, counter>;
       using grants_t  = eosio::multi_index<"grants"_n, grant>;
       using plots_t   = eosio::multi_index<"plots"_n, plot>;
 

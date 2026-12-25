@@ -27,14 +27,14 @@ Money in a bank account can follow the same weights through a payment file. See 
 ## Folders
 Everything is in this repository, with one folder and one README per technology. There isn't one per chain, because the same contracts run on every chain of a kind.
 
-None of the contracts have been audited or run on a public network yet.
+The contracts have been tried on public test networks, see [TESTNETS.md](TESTNETS.md). None have been audited or run with real money yet.
 
 ## Which one to choose
 
 | Chain | One daily claim | Best for |
 | --- | --- | --- |
 | **Antelope** | Usually no fee | Daily claims by many people |
-| **Solana** | 1,713 compute units | Low fees, after a storage deposit of about 0.003 SOL per member |
+| **Solana** | 1,713 compute units | Low fees, after a storage deposit of about 0.0011 SOL per member |
 | **Sui** | About 0.0023 SUI | Low fees, and apps that pay fees for their users |
 | **Stacks** | 0.08% of a block | Holding the pot in bitcoin, as sBTC |
 | **EVM** | 44,472 gas | Layer 2s. Too expensive on Ethereum mainnet for most people |

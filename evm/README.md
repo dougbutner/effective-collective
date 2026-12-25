@@ -65,4 +65,13 @@ source .env            # or export each value
 forge script script/Deploy.s.sol:Deploy --rpc-url $RPC_URL --broadcast --interactives 1
 ```
 
-These contracts have not been audited or run on a live network. Use a testnet first.
+## Try it on a testnet
+This deploys everything with a test token, and uses every main feature with five test members. Use a new key that only holds test coins:
+
+```sh
+export TRIAL_KEY=0x...                 # Pays for everything
+export MEMBER_GAS=300000000000000000   # Coins for each member's gas, in wei
+forge script script/Trial.s.sol:Trial --rpc-url $RPC_URL --broadcast --slow
+```
+
+These contracts have not been audited or run with real money. Use a testnet first. Results are in [TESTNETS.md](../TESTNETS.md#evm).
