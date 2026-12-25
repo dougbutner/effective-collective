@@ -12,6 +12,7 @@ This README contains an overview of the Effective Collective project
 | [sui](sui) | Move contracts for Sui |
 | [stacks](stacks) | Clarity contracts for Stacks, a layer on Bitcoin |
 | [fiat](fiat) | Divides money in a bank account by the same weights, as a payment file for the bank |
+| [flow](flow) | A payment splitter with its own site: one address gets paid, and forwards exact percentages to others |
 | [CHAINS.md](CHAINS.md) | How the blockchains compare, including XRP and Bitcoin |
 
 The 0.0.1 draft of the paper is in the folder **"Effective Collective Paper."** You can read an overview of it below. 

@@ -1,0 +1,38 @@
+{
+  "name": "flow-funding-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test test/*.test.ts",
+    "test:browser": "node test/browser/run.mjs",
+    "contracts": "node scripts/contracts.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@wharfkit/antelope": "^4.0.2",
+    "@wharfkit/session": "^4.0.2",
+    "@wharfkit/wallet-plugin-anchor": "^4.0.2",
+    "@wharfkit/wallet-plugin-cloudwallet": "^4.0.2",
+    "@wharfkit/web-renderer": "^4.0.2",
+    "d3-geo": "^3.1.2",
+    "marked": "^18.4.4",
+    "preact": "^11.3.0",
+    "topojson-client": "^3.1.0",
+    "viem": "^2.58.15",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@types/d3-geo": "^3.1.1",
+    "@types/node": "^26.6.12",
+    "@types/topojson-client": "^3.1.5",
+    "@types/topojson-specification": "^1.0.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
