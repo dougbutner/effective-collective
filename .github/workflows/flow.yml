@@ -43,7 +43,8 @@ jobs:
         run: |
           curl -fsSL --retry 3 -o "$RUNNER_TEMP/cdt.deb" "$CDT_URL"
           echo "$CDT_SHA256  $RUNNER_TEMP/cdt.deb" | sha256sum --check
-          sudo apt-get install -y "$RUNNER_TEMP/cdt.deb"
+          dpkg-deb -x "$RUNNER_TEMP/cdt.deb" "$RUNNER_TEMP/cdt"   # Installing it would pull in packages it doesn't need here
+          echo "CDT=$(find "$RUNNER_TEMP/cdt" -path '*/bin/cdt-cpp' | head -1)" >> "$GITHUB_ENV"
 
       - name: Test the Antelope contract
         working-directory: flow/antelope
