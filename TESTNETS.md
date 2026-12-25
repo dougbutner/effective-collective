@@ -17,8 +17,7 @@ The contracts run on public test networks, where coins have no value. On every n
 - **The pot:** two deposits are divided by weight. Projects received exactly the expected amounts: 4,280 and 1,360 of every 5,760, minus rounding and what waits in the world's node
 - **Collecting twice:** refused
 - **Garden Fund:** a grant is paid after two stewards approve it
-
-Support earns ∑ once per day, so collecting ∑ is tested on a later day than the rest.
+- **Collecting ∑:** support earns ∑ once per day, so this ran after midnight UTC. After one day, the projects collected exactly the 244 and 44 ∑ that their supporters had assigned. Passing on ∑ from a nation needs a second day, because the test nation earns 138 a day and only whole multiples of 144 move. That has not run on a testnet yet
 
 ## Found and fixed
 On Antelope, a finished Garden Fund grant could pass its number on to the next one. An approval meant for the first grant could then have counted for the second. Numbers are now never used again.
@@ -36,7 +35,7 @@ Look up accounts on the [Telos testnet explorer](https://explorer-test.telos.net
 | community | [effectivecom](https://explorer-test.telos.net/account/effectivecom) |
 | garden | [effectivegdn](https://explorer-test.telos.net/account/effectivegdn) |
 
-A daily claim used 160 to 190 µs of CPU. To repeat the test, see [antelope/testnet](antelope/testnet).
+A daily claim used 160 to 410 µs of CPU. To repeat the test, see [antelope/testnet](antelope/testnet).
 
 ### EVM
 The [test script](evm/script/Trial.s.sol) passes on a local network. It has not run on a public one yet.

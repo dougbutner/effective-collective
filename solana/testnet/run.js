@@ -114,7 +114,11 @@ const NATION = 2;
 if (process.argv[2] === "collect") {
   console.log("projects before", await project(1), await project(2));
   await step("claim again", client.claim(ana, sum, await tokens(ana.address, sum)));
-  await step("route from the nation", client.route(NATION, LIST));
+  // An area passes on whole multiples of 144. The nation earns 138 a day, so it takes two days
+  await step("route from the nation", client.route(NATION, LIST)).catch((error) => {
+    assert.equal(error.message, "#31");
+    console.log("    nothing to route yet");
+  });
   for (const id of [1, 2]) await step(`collect project ${id}`, collect(id));
   console.log("∑ collected", await Promise.all(owners.map((owner) => balance(owner.address, sum))));
   process.exit();

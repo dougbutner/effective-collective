@@ -31,7 +31,11 @@ if (process.argv[2] === 'collect') {
   const projects = await rows(PROJECTS, 'projects')
   console.log('projects before', JSON.stringify(projects))
   await step('claim, a day later', [TOKEN, 'claim', { member: ana }, ana])
-  await step('route from the world', [COMMUNITY, 'route', { id: 1 }, ana])
+  // An area passes on whole multiples of 144. The nation earns 138 a day, so it takes two days
+  await step('route from the nation', [COMMUNITY, 'route', { id: 2 }, ana]).catch((error) => {
+    assert.match(error.message, /Nothing/)
+    console.log('      nothing to route yet')
+  })
   for (const [i, owner] of OWNERS.entries()) await step(`collect project ${i + 1}`, [PROJECTS, 'collect', { id: i + 1 }, owner])
   for (const [i, owner] of OWNERS.entries()) after[i] = (await sum(owner)) - before[i]
   console.log('∑ collected', after, 'claimed by the first member', await sum(ana))
