@@ -1,0 +1,30 @@
+# Splits tokens that wait in EVM splitters. Does nothing until FLOW_SPLITTERS is set: see flow/docs/automatic.md
+name: Flow keeper
+
+on:
+  schedule:
+    - cron: '17 * * * *'   # Hourly, away from the busy start of the hour
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: flow-keeper
+
+jobs:
+  split:
+    if: vars.FLOW_SPLITTERS != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+        working-directory: flow/keeper
+      - run: npm start
+        working-directory: flow/keeper
+        env:
+          FLOW_SPLITTERS: ${{ vars.FLOW_SPLITTERS }}
+          KEEPER_KEY: ${{ secrets.KEEPER_KEY }}

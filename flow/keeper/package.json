@@ -2,6 +2,6 @@
   "name": "flow-keeper",
   "private": true,
   "type": "module",
-  "scripts": { "start": "node keeper.ts" },
+  "scripts": { "start": "node keeper.ts", "test": "node --test test/*.test.mjs" },
   "dependencies": { "viem": "2.58.15" }
 }

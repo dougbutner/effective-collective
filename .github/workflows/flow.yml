@@ -1,0 +1,89 @@
+# Tests the flow funding contracts, keeper and site. A push to master then publishes the site on GitHub Pages
+name: Flow funding
+
+on:
+  push:
+    branches: [master]
+    paths: [flow/**, evm/lib/**, .github/workflows/flow.yml]
+  pull_request:
+    paths: [flow/**, evm/lib/**, .github/workflows/flow.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: flow-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  test:
+    name: Contracts and site
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: flow/*/package-lock.json
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.7.1
+
+      - name: Test the EVM contract
+        working-directory: flow/evm
+        run: forge test
+
+      - name: Install the Antelope compiler
+        env:
+          CDT_URL: https://github.com/AntelopeIO/cdt/releases/download/v4.1.1/cdt_4.1.1-1_amd64.deb
+          CDT_SHA256: d946e6b64f297442d19e486401aa49f956080b07a1fa6335f29976106175b588
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/cdt.deb" "$CDT_URL"
+          echo "$CDT_SHA256  $RUNNER_TEMP/cdt.deb" | sha256sum --check
+          sudo apt-get install -y "$RUNNER_TEMP/cdt.deb"
+
+      - name: Test the Antelope contract
+        working-directory: flow/antelope
+        run: npm ci && ./build.sh test && npm test
+
+      - name: Test the keeper
+        working-directory: flow/keeper
+        run: npm ci && npm test
+
+      - name: Test and build the site
+        working-directory: flow/site
+        run: |
+          npm ci
+          node scripts/contracts.mjs --check   # The site must hold exactly the contracts compiled above
+          npm test
+          npm run build
+
+      - name: Use the site in a browser, on a local chain
+        working-directory: flow/site
+        run: |
+          npm install --no-save playwright@1.63.0
+          npx playwright install --with-deps chromium
+          npm run test:browser
+
+      - uses: actions/upload-pages-artifact@v5
+        if: github.ref == 'refs/heads/master'
+        with:
+          path: flow/site/dist
+
+  publish:
+    name: Publish the site
+    if: github.ref == 'refs/heads/master'
+    needs: test
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5
