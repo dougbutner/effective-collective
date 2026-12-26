@@ -17,7 +17,8 @@ The contracts run on public test networks, where coins have no value. On every n
 - **The pot:** two deposits are divided by weight. Projects received exactly the expected amounts: 4,280 and 1,360 of every 5,760, minus rounding and what waits in the world's node
 - **Collecting twice:** refused
 - **Garden Fund:** a grant is paid after two stewards approve it
-- **Collecting ∑:** support earns ∑ once per day, so this ran after midnight UTC. After one day, the projects collected exactly the 244 and 44 ∑ that their supporters had assigned. Passing on ∑ from a nation needs a second day, because the test nation earns 138 a day and only whole multiples of 144 move. That has not run on a testnet yet
+- **Collecting ∑:** support earns ∑ once per day, so this ran after midnight UTC. After one day, the projects collected exactly the 244 and 44 ∑ that their supporters had assigned
+- **Passing on ∑ from a nation:** the test nation earns 138 ∑ a day, and only whole multiples of 144 move. On the second day it passed on 144, so the projects collected exactly 340 and 92 ∑
 
 ## Found and fixed
 On Antelope, a finished Garden Fund grant could pass its number on to the next one. An approval meant for the first grant could then have counted for the second. Numbers are now never used again.
