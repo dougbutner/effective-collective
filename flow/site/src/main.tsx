@@ -16,7 +16,7 @@ const links = [['setup', 'Set up'], ['splits', 'Your splits'], ['law', 'Where it
 const titles: Record<string, string> = { setup: 'Set up a splitter', splits: 'Your splits', law: 'Where you can use it' }
 
 function App() {
-  const [[page = '', part = ''], setRoute] = useState(read)
+  const [[page = '', part = '', item = ''], setRoute] = useState(read)
   useEffect(() => {
     const change = () => { setRoute(read()); window.scrollTo(0, 0) }
     window.addEventListener('hashchange', change)
@@ -30,7 +30,7 @@ function App() {
         <nav aria-label="Main">{links.map(([id, name]) => <a key={id} href={`#/${id}`} aria-current={page === id ? 'page' : undefined}>{name}</a>)}</nav>
       </header>
       <main>
-        {page === 'setup' ? <Setup /> : page === 'splits' ? <Splits /> : page === 'law' ? <Law /> : page === 'docs' ? <Docs page={part} /> : <Home />}
+        {page === 'setup' ? <Setup /> : page === 'splits' ? <Splits network={part} address={item} /> : page === 'law' ? <Law /> : page === 'docs' ? <Docs page={part} /> : <Home />}
       </main>
       <footer class="bottom">
         <p>Part of <a href="https://github.com/dougbutner/effective-collective">Effective Collective</a>. This site has no server and never holds your money or keys. What you type stays in this browser until you sign it in your wallet.</p>

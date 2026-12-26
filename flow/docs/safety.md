@@ -2,6 +2,14 @@
 
 > The contracts pass their tests, but nobody independent has audited them. Use a test network first, and then only amounts you can afford to lose.
 
+They have divided payments correctly on two public test networks, where anyone can check:
+
+| Network | Payment | Shares |
+| --- | --- | --- |
+| Telos testnet | [3 TLOS](https://explorer-test.telos.net/transaction/e4b4052aacb893ac34a525b567820a2cc52781a03df168bf034ccba5b5658464) | 1.5, 0.9 and 0.6 |
+| Telos EVM testnet | [3 TLOS](https://testnet.teloscan.io/tx/0xabe4f7c3e35ac014cc3d6751920e2a226bbcd86b4f975d4f456bc90358569af4) | 1.5, 0.9 and 0.6 |
+| Telos EVM testnet | [100 of a test token](https://testnet.teloscan.io/tx/0xcd28f40f24cc630838cb116028207af92af172b82aae25f3b9ca3df9b3e64831) | 50, 30 and 20 |
+
 ## Before you create a splitter
 
 - Copy every address from its owner, and compare the first and last six characters.

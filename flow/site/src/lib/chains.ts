@@ -84,7 +84,7 @@ const evm: Omit<EvmChain, 'kind'>[] = [
   },
   {
     id: 41, key: 'telos-evm-testnet', name: 'Telos EVM testnet', testnet: true, rpc: ['https://rpc.testnet.telos.net'],
-    explorer: 'https://testnet.teloscan.io', coin: { name: 'Telos', symbol: 'TLOS' }, tokens: [],
+    explorer: 'https://testnet.teloscan.io', coin: { name: 'Telos', symbol: 'TLOS' }, faucet: 'https://app.telos.net/testnet/evm-faucet', tokens: [],
   },
   {
     id: 1449000, key: 'xrpl-evm-testnet', name: 'XRPL EVM testnet', testnet: true, rpc: ['https://rpc.testnet.xrplevm.org'],
@@ -147,4 +147,6 @@ export const ownCoin = (chain: Chain): Coin =>
 export const coinId = (coin: Coin) => `${coin.contract.toLowerCase()}:${coin.symbol}`
 export const addressLink = (chain: Chain, address: string) =>
   chain.kind === 'evm' ? `${chain.explorer}/address/${address}` : chain.explorer + address
+/** A page of this site that shows one splitter, to share with recipients */
+export const splitterLink = (chain: Chain, address: string) => `#/splits/${chain.key}/${address}`
 export const txLink = (chain: Chain, tx: string) => (chain.kind === 'evm' ? `${chain.explorer}/tx/${tx}` : chain.explorerTx + tx)
