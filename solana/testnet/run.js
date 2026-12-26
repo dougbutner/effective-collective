@@ -120,7 +120,7 @@ if (process.argv[2] === "collect") {
     console.log("    nothing to route yet");
   });
   for (const id of [1, 2]) await step(`collect project ${id}`, collect(id));
-  console.log("∑ collected", await Promise.all(owners.map((owner) => balance(owner.address, sum))));
+  console.log("∑ collected so far", await Promise.all(owners.map((owner) => balance(owner.address, sum))));
   process.exit();
 }
 
